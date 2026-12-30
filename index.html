@@ -14,8 +14,13 @@ a{display:inline-block;padding:14px 22px;border-radius:12px;background:#b45309;c
 </head>
 <body>
 <div style="text-align:center">
-  <p>اضغط الزر لفتح سجل الحضور</p>
+  <p>جارٍ فتح سجل الحضور…</p>
   <a id="go" href="https://script.google.com/macros/s/AKfycbxraDaFyJNHwms7Xvd1AUcTGpbdU4c50mqDOD1yspnqJqE_RrQ6GaGJT2iCS0q8NT0/exec">فتح سجل الحضور</a>
 </div>
+<script>
+if (window.navigator.standalone === true) {
+  location.replace('https://script.google.com/macros/s/AKfycbxraDaFyJNHwms7Xvd1AUcTGpbdU4c50mqDOD1yspnqJqE_RrQ6GaGJT2iCS0q8NT0/exec');
+}
+</script>
 </body>
 </html>
