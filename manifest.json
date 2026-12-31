@@ -1,0 +1,16 @@
+{
+  "name": "سجل الحضور - اللجنة التعليمية",
+  "short_name": "سجل الحضور",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1b2020",
+  "theme_color": "#1b2020",
+  "icons": [
+    { "src": "icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" },
+    { "src": "icon.png", "sizes": "180x180", "type": "image/png", "purpose": "maskable" }
+  ]
+}
